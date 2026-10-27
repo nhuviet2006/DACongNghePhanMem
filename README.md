@@ -8,7 +8,7 @@
 * **Libraries:** Lombok, SpringDoc OpenAPI (Swagger v2.8.5)
 
 # Cấu trúc thư mục dự án 
-
+```text
 src/main/java/com/ehealthcare/core/
 │
 ├── auth/                    # Module Xác thực & Phân quyền
