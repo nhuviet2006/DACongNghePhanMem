@@ -19,7 +19,7 @@ src/main/java/com/ehealthcare/core/
 ├── kiosk/                   # Module Kiosk lấy số thứ tự tự động
 ├── phongkham/               # Module Bác sĩ khám bệnh & Kê đơn
 └── thungan/                 # Module Quầy thuốc & Thanh toán viện phí
-
+```
 ## Hướng dẫn sử dụng
     1. Clone repository về máy
     git clone [https://github.com/nhuviet2006/DACongNghePhanMem.git]
