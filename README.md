@@ -20,7 +20,7 @@ src/main/java/com/ehealthcare/core/
 ├── phongkham/               # Module Bác sĩ khám bệnh & Kê đơn
 └── thungan/                 # Module Quầy thuốc & Thanh toán viện phí
 
-# Hướng dẫn sử dụng
+## Hướng dẫn sử dụng
     1. Clone repository về máy
     git clone [https://github.com/nhuviet2006/DACongNghePhanMem.git]
 
@@ -30,15 +30,15 @@ src/main/java/com/ehealthcare/core/
     3. Chuyển sang nhánh phát triển (dev)
     git checkout dev
 
-# Chạy ứng dụng
+## Chạy ứng dụng
     Mở file CoreApplication.java trong thư mục src/main/java/com/ehealthcare/core và bấm nút Run ở góc trên bên phải màn hình (nếu đã cài java) 
     hoặc gõ trên terminal: ./mvnw spring-boot:run
 
-# Truy cập tài liệu API (Swagger UI)
+## Truy cập tài liệu API (Swagger UI)
     Sau khi ứng dụng khởi động thành công (thông báo Started CoreApplication), mở trình duyệt web và truy cập: 
             http://localhost:8080/swagger-ui/index.html ; Tại đây, toàn bộ API của các thành viên sẽ tự động hiển thị.
 
-# Quy tắc làm việc nhóm:
+## Quy tắc làm việc nhóm:
     1. Tuyệt đối không ai được code hoặc push trực tiếp lên nhánh dev hay main. Mọi công việc đều phải thực hiện trên nhánh tính năng riêng của từng thành viên
 
     2.Cập nhật code: Trước khi bắt đầu làm việc hoặc trước khi viết tính năng mới, mỗi thành viên bắt buộc phải chuyển về nhánh dev và kéo code mới nhất về máy để tránh xung đột:
