@@ -10,7 +10,7 @@ services:
       TZ: Asia/Ho_Chi_Minh
       PGTZ: Asia/Ho_Chi_Minh
     ports:
-      - "5433:5432"   
+      - "5434:5432"   
     volumes:
       - ehealthcare_pgdata:/var/lib/postgresql/data
       - ./core/src/main/resources/db:/docker-entrypoint-initdb.d:ro
