@@ -1,0 +1,24 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: ehealthcare-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ehealthcare
+      POSTGRES_USER: ehealthcare
+      POSTGRES_PASSWORD: ehealthcare_dev
+      TZ: Asia/Ho_Chi_Minh
+      PGTZ: Asia/Ho_Chi_Minh
+    ports:
+      - "5433:5432"   
+    volumes:
+      - ehealthcare_pgdata:/var/lib/postgresql/data
+      - ./core/src/main/resources/db:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ehealthcare -d ehealthcare"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  ehealthcare_pgdata:
